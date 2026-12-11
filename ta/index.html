@@ -100,12 +100,29 @@ footer a{color:#fff}
 .small{font-size:.86rem;color:var(--muted)}
 @media(max-width:640px){.hero h1{font-size:1.55rem}nav.main{display:none}}
 </style>
+<!--mbnav--><style>
+.mbnav{display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.mbnav a{color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:7px 9px;border-radius:8px;white-space:nowrap}
+.mbnav a:hover{background:#12325e}
+.mbburger{display:none;background:none;border:0;color:#fff;font-size:1.55rem;line-height:1;cursor:pointer;padding:6px 8px}
+@media(max-width:900px){
+.mbburger{display:block;margin-inline-start:auto}
+.mbnav{position:fixed;top:0;inset-inline-end:0;height:100dvh;width:min(86vw,340px);background:#050b14;z-index:999;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;padding:64px 22px 22px;transform:translateX(105%);transition:transform .28s ease;box-shadow:-8px 0 30px rgba(0,0,0,.35);overflow-y:auto}
+[dir=rtl] .mbnav{transform:translateX(-105%);box-shadow:8px 0 30px rgba(0,0,0,.35)}
+.mbnav.open{transform:translateX(0)!important}
+.mbnav a{color:#fff;font-size:1.05rem;padding:16px 4px;border-bottom:1px solid #26313f;border-radius:0}
+.mbnav a:hover{background:none;text-decoration:underline}
+.mbclose{position:absolute;top:14px;inset-inline-end:16px;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer;line-height:1}
+}
+@media(min-width:901px){.mbclose{display:none}}
+</style>
 </head>
 <body>
 <header>
   <a class="brand" href="https://tours.mybonus.ca/ta/"><img src="../assets/logo-1080.png" alt="GTA Private Car Tours">GTA Private Car Tours <span style="font-weight:600;color:#bfe0dd">多倫多包車旅遊</span></a>
   <nav class="main"><a href="#tours">சுற்றுலாக்கள்</a><a href="#car">கார்</a><a href="#how">எப்படி செயல்படுகிறது</a><a href="#faq">அடிக்கடி கேட்கப்படும் கேள்விகள்</a><a href="#contact">தொடர்பு</a></nav>
   <label class="langpick-wrap"><span aria-hidden="true">🌐</span><select class="langpick" aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="https://tours.mybonus.ca/">English</option><option value="https://tours.mybonus.ca/zh-hant/">繁體中文</option><option value="https://tours.mybonus.ca/zh-hans/">简体中文</option><option value="https://tours.mybonus.ca/pa/">ਪੰਜਾਬੀ</option><option value="https://tours.mybonus.ca/hi/">हिन्दी</option><option value="https://tours.mybonus.ca/ur/">اردو</option><option value="https://tours.mybonus.ca/tl/">Tagalog</option><option value="https://tours.mybonus.ca/es/">Español</option><option value="https://tours.mybonus.ca/fa/">فارسی</option><option value="https://tours.mybonus.ca/ar/">العربية</option><option value="https://tours.mybonus.ca/fr/">Français</option><option value="https://tours.mybonus.ca/ja/">日本語</option><option value="https://tours.mybonus.ca/ko/">한국어</option><option value="https://tours.mybonus.ca/th/">ไทย</option><option value="https://tours.mybonus.ca/id/">Bahasa Indonesia</option><option value="https://tours.mybonus.ca/ru/">Русский</option><option value="https://tours.mybonus.ca/vi/">Tiếng Việt</option><option value="https://tours.mybonus.ca/ta/" selected>தமிழ்</option><option value="https://tours.mybonus.ca/pt/">Português</option><option value="https://tours.mybonus.ca/uk/">Українська</option><option value="https://tours.mybonus.ca/pl/">Polski</option><option value="https://tours.mybonus.ca/ro/">Română</option><option value="https://tours.mybonus.ca/nl/">Nederlands</option><option value="https://tours.mybonus.ca/it/">Italiano</option><option value="https://tours.mybonus.ca/am/">አማርኛ</option><option value="https://tours.mybonus.ca/el/">Ελληνικά</option><option value="https://tours.mybonus.ca/tr/">Türkçe</option><option value="https://tours.mybonus.ca/he/">עברית</option><option value="https://tours.mybonus.ca/gu/">ગુજરાતી</option><option value="https://tours.mybonus.ca/bn/">বাংলা</option><option value="https://tours.mybonus.ca/de/">Deutsch</option></select></label>
+<button class="mbburger" aria-label="Menu" aria-expanded="false" aria-controls="mbnav">&#9776;</button><nav class="mbnav" id="mbnav" aria-label="மெனு"><button class="mbclose" aria-label="Close">&times;</button><a href="https://mybonus.ca/ta/">முகப்பு</a><a href="https://banks.mybonus.ca/ta/">வங்கிகள்</a><a href="https://cashback.mybonus.ca/ta/">கேஷ்பேக்</a><a href="https://drivers.mybonus.ca/ta/">ஓட்டுநர்கள்</a><a href="https://phone.mybonus.ca/ta/">தொலைபேசி</a><a href="https://superpatch.mybonus.ca/ta/">Super Patch</a><a href="https://tours.mybonus.ca/ta/">சுற்றுப்பயணங்கள்</a></nav>
 </header>
 <div class="hero">
   <h1>டொராண்டோ &amp; GTA-விலிருந்து தனியார் கார் சுற்றுலாக்கள்</h1>
@@ -168,5 +185,6 @@ footer a{color:#fff}
 </footer>
 <!-- TODO at launch: replace the Facebook / Instagram placeholder text in the
      contact section with the live Page / profile URLs (href links). -->
+<script>(function(){var b=document.querySelector('.mbburger'),n=document.querySelector('.mbnav');if(!b||!n)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}b.addEventListener('click',function(){set(!n.classList.contains('open'))});n.addEventListener('click',function(e){if(e.target.closest('a,.mbclose'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 </body>
 </html>

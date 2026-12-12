@@ -114,8 +114,22 @@ header{position:relative}
 .mbnav a{color:#fff;font-size:1.05rem;padding:14px 4px;border-bottom:1px solid #26313f;border-radius:0;white-space:normal}
 }
 </style>
-<!-- pwa-v1 --><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#014c2e"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="icon" type="image/svg+xml" href="/icon-192.svg"><link rel="apple-touch-icon" href="/icon-192.svg"><link rel="stylesheet" href="../mb.css?v=20261211e"></head>
-<body>
+<!-- pwa-v1 --><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#014c2e"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="icon" type="image/svg+xml" href="/icon-192.svg"><link rel="apple-touch-icon" href="/icon-192.svg"><link rel="stylesheet" href="../mb.css?v=20261211e"><style>
+/* red-white preview override */
+:root{--ca-red:#B3001B;--ca-red-dark:#7A0013;--ink:#1A1A1A}
+html,body{margin:0!important;padding:0!important;overflow-x:clip!important;overflow-y:visible!important;background:#fff;color:#1A1A1A}
+img.ca-banner{display:block;width:100vw;max-width:100vw;height:auto;object-fit:contain;margin:0;padding:0;border:0}
+nav,.simplenav,header,.hero,footer{background:#B3001B!important;color:#fff!important}
+nav a,.simplenav a,header a,.hero h1,.hero p,footer,footer a{color:#fff!important}
+h1,h2,h3{color:#7A0013}
+.hero h1,.card h2,footer h2{color:#fff!important}
+a{color:#7A0013}
+.btn,button,.badge,th{background:#B3001B!important;color:#fff!important}
+.card{background:#FFF5F5!important;color:#1A1A1A!important;border-top:5px solid #B3001B!important}
+table{display:block;overflow-x:auto;max-width:100%}
+img{max-width:100%;height:auto}
+</style></head>
+<body><img class="ca-banner" src="../header-cartoon.svg" alt="MyBonus.ca">
 <header>
   <a class="brand" href="https://tours.mybonus.ca/gu/"><img src="../assets/logo-1080.png" alt="GTA Private Car Tours">GTA Private Car Tours <span style="font-weight:600;color:#bfe0dd">多倫多包車旅遊</span></a>
   <nav class="main"><a href="#tours">ટૂર</a><a href="#car">કાર</a><a href="#how">તે કેવી રીતે કામ કરે છે</a><a href="#faq">વારંવાર પૂછાતા પ્રશ્નો</a><a href="#contact">સંપર્ક</a></nav>

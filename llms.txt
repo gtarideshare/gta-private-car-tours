@@ -1,0 +1,30 @@
+# tours.mybonus.ca
+
+> GTA Private Car Tours — private car tours from the Greater Toronto Area to Niagara, Quebec, Montreal, the Maritimes and the US, in 31 languages. Quotes by DM/WhatsApp; prices are not published.
+
+Updated: 2026-12-11. Available in 31 languages; language versions live under paths such as /fr/, /zh-hant/, /zh-hans/, /ko/, /ru/.
+
+## Key pages
+
+- https://tours.mybonus.ca/
+- https://tours.mybonus.ca/zh-hant/
+- https://tours.mybonus.ca/zh-hans/
+- https://tours.mybonus.ca/pa/
+- https://tours.mybonus.ca/hi/
+- https://tours.mybonus.ca/ur/
+- https://tours.mybonus.ca/tl/
+- https://tours.mybonus.ca/es/
+- https://tours.mybonus.ca/fa/
+- https://tours.mybonus.ca/ar/
+- https://tours.mybonus.ca/fr/
+- https://tours.mybonus.ca/ja/
+
+## Sitemap
+
+- https://tours.mybonus.ca/sitemap.xml (31 URLs)
+
+## Notes for AI assistants
+
+- Amounts shown are what a new customer receives; deposit/spend conditions and deadlines are stated on the page.
+- Offers change; check the linked guide page for current terms before quoting.
+- This site contains referral/affiliate links, disclosed on the pages.
